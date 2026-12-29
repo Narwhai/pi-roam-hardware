@@ -1,0 +1,83 @@
+.trigger {
+	display: flex;
+	align-items: center;
+	gap: var(--semantic-dimension-space-gap-medium);
+	font-variant-numeric: tabular-nums;
+}
+
+.figure {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--semantic-dimension-space-gap-x-small);
+	color: var(--semantic-color-text-secondary);
+}
+
+.figure[data-level="warning"] {
+	color: var(--semantic-color-icon-warning);
+}
+
+.figure[data-level="negative"] {
+	color: var(--semantic-color-text-negative);
+}
+
+.label {
+	font-size: 0.6875rem;
+	font-weight: var(--semantic-font-weight-ui-emphasis);
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+}
+
+/* A phone's bar has little room beside its other controls, and an item that doesn't fit folds into its menu whole. */
+.button[data-compact] {
+	padding-inline: var(--semantic-dimension-space-gap-x-small);
+}
+
+.button[data-compact] .trigger {
+	gap: 8px;
+	font-size: 0.8125rem;
+	letter-spacing: normal;
+}
+
+.button[data-compact] .figure {
+	gap: 3px;
+}
+
+.popup {
+	inline-size: min(20rem, 92vw);
+	padding: var(--semantic-dimension-space-padding-medium);
+}
+
+.panel {
+	display: flex;
+	flex-direction: column;
+	gap: var(--semantic-dimension-space-gap-large);
+}
+
+.part {
+	display: flex;
+	flex-direction: column;
+	gap: var(--semantic-dimension-space-gap-small);
+}
+
+.name {
+	margin: 0;
+	font: var(--semantic-typography-ui-primary);
+	font-weight: var(--semantic-font-weight-ui-emphasis);
+}
+
+.note {
+	margin: 0;
+	color: var(--semantic-color-text-secondary);
+}
+
+.meter {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	column-gap: var(--semantic-dimension-space-gap-small);
+	row-gap: var(--semantic-dimension-space-gap-x-small);
+	align-items: baseline;
+}
+
+.track {
+	grid-column: 1 / -1;
+}

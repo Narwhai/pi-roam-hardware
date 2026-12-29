@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "roman.hardware",
+	"version": "0.1.0",
+	"title": "Hardware load",
+	"description": "Your machine's CPU and GPU load and temperatures in the title bar of every page, beside the usage limits.",
+	"requires": ["pi.chrome"]
+}
